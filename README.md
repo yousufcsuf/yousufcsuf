@@ -39,13 +39,13 @@ An AI agent makes promises, such as "never refund more than $100 without approva
 - Built a guided learning workflow in React, TypeScript, Node.js and AWS Lambda
 - Connected the app to Canvas, with secure student login (LTI 1.3, JWT) and automatic grade return
 
-**Salesforce Consultant / Developer** · Eagle Creek / Eviden · Jan 2023 to Jun 2024
+**Software Engineer** · Eagle Creek / Eviden · Jan 2023 to Jun 2024
 
 - Cut repetitive data entry by about 20% with Salesforce automation
 - Built Java and Spring Boot REST services
 - Traced production defects and timeouts through logs, and verified the fixes before release
 
-**Junior Salesforce Developer** · Eagle Creek · Dec 2021 to Dec 2022
+**Junior Software Engineer** · Eagle Creek · Dec 2021 to Dec 2022
 
 ## `04` Skills
 
