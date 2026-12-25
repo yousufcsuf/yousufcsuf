@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Yousuf Borna, full-stack AI engineer in San Diego, open to work. 2.5 years of software development, about 20% less manual data entry, NSF-funded AI research, M.S. in Computer Science 2026.">
+  <img src="assets/header-light.svg" width="100%" alt="Yousuf Borna, full-stack AI engineer in San Diego, open to work. 2.5 years of software engineering, a 32-case LLM evaluation set, NSF-funded AI research, M.S. in Computer Science 2026.">
 </picture>
 
 I build the whole AI feature: the search behind it, the API, the screen, and the tests that show it works.
@@ -33,6 +33,12 @@ An AI agent makes promises, such as "never refund more than $100 without approva
 
 ## `03` Experience
 
+**Full-Stack Generative AI Engineer** · Saayam For All · Nov 2026 to present
+
+- Built an LLM evaluation framework in Python with 32 test cases. The production prompt passed 90.6% and the control prompt 84.4%
+- Built a tool-calling workflow with Groq that finds emergency services across 73 records and rejected all 6 invalid test inputs
+- Fixed 2 integration failures in the test setup for an AWS Lambda AI backend, and added 12 regression tests
+
 **Graduate Research Assistant, Software and AI Engineering** · CSU Fullerton · Feb 2025 to Sep 2025
 
 - Built the Python RAG pipeline behind mentor recommendations on MentorPal, an NSF-funded project
@@ -41,24 +47,28 @@ An AI agent makes promises, such as "never refund more than $100 without approva
 
 **Software Engineer** · Eagle Creek / Eviden · Jan 2023 to Jun 2024
 
-- Cut repetitive data entry by about 20% with Salesforce automation
-- Built Java and Spring Boot REST services
-- Traced production defects and timeouts through logs, and verified the fixes before release
+- Built Java and Spring Boot microservices with REST APIs, request validation and JPA/Hibernate
+- Investigated slow API responses (p95 and p99) and failed background jobs with correlated logs and traces
+- Resolved broken API contracts with other teams, and verified production releases with QA
 
 **Junior Software Engineer** · Eagle Creek · Dec 2021 to Dec 2022
+
+- Built Java REST endpoints with SQL data access and reusable validation
+- Wrote unit tests and investigated data-processing defects
 
 ## `04` Skills
 
 | Area | What I use |
 | --- | --- |
-| **AI** | RAG, embeddings, semantic search, LangChain, FAISS, LLM APIs, retrieval evaluation |
-| **Languages** | Python, TypeScript, JavaScript, Java, SQL, Apex |
-| **Full-stack** | React, Next.js, FastAPI, Node.js, Spring Boot, REST APIs |
-| **Data and cloud** | PostgreSQL, Redis, MongoDB, AWS Lambda, API Gateway, Docker, GitHub Actions |
-| **Learning next** | LangGraph, Kafka, OpenTelemetry, PyTorch, Hugging Face |
+| **AI** | RAG, embeddings, semantic search, LangChain, FAISS, LLM APIs, Groq, tool calling, prompt and retrieval evaluation |
+| **Languages** | Python, TypeScript, JavaScript, Java, SQL |
+| **Full-stack** | React, Next.js, FastAPI, Node.js, Spring Boot, REST APIs, microservices |
+| **Data and cloud** | PostgreSQL, Redis, MongoDB, AWS Lambda, API Gateway, Docker |
+| **Testing and delivery** | pytest, unit and regression tests, GitHub Actions, logging, distributed tracing |
+| **Learning next** | Kafka, OpenTelemetry, PyTorch, Hugging Face |
 
 ## `05` Education
 
 **M.S. Computer Science**, CSU Fullerton, 2026 · **B.S. Computer Science**, Siena College, 2021
 
-**Certifications:** Databricks Generative AI Fundamentals · Databricks AI Agent Fundamentals · Salesforce Certified Platform App Builder
+**Certifications:** Databricks Generative AI Fundamentals · Databricks AI Agent Fundamentals
