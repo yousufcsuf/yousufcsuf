@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Yousuf Borna, full-stack AI engineer in San Diego, open to work. 2.5 years of paid development, about 20% less manual data entry, NSF-funded AI research, M.S. in Computer Science 2026.">
+  <img src="assets/header-light.svg" width="100%" alt="Yousuf Borna, full-stack AI engineer in San Diego, open to work. 2.5 years of software development, about 20% less manual data entry, NSF-funded AI research, M.S. in Computer Science 2026.">
 </picture>
 
 I build the whole AI feature: the search behind it, the API, the screen, and the tests that show it works.
